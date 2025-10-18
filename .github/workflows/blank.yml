@@ -1,0 +1,3 @@
+# ตัวอย่างคำสั่งใน GitHub Actions
+- name: Build iOS
+  run: flutter build ipa --release
